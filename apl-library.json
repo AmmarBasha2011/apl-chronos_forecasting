@@ -1,0 +1,20 @@
+{
+  "name": "chronos_forecasting",
+  "package": "chronos-forecasting",
+  "version": "1.0.0",
+  "title": "مكتبة chronos_forecasting — مكتبة chronos للغة APL للغة APL",
+  "description": "مكتبة chronos للغة APL. كلمات عربية للغة APL تلف حزمة chronos.",
+  "entry": "chronos_forecasting_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chronos-forecasting"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chronos_forecasting"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chronos_forecasting"
+}
